@@ -1,0 +1,12 @@
+* text=auto
+*.papp binary
+*.bin binary
+*.png binary
+*.jpg binary
+*.bmp binary
+*.zip binary
+*.wad binary
+*.pak binary
+*.ttf binary
+*.otf binary
+*.a binary

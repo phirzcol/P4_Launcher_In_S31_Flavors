@@ -1,0 +1,15 @@
+build/
+build_*/
+out/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+__pycache__/
+*.pyc
+.vscode/
+launcher/sdkconfig.*
+!launcher/sdkconfig.defaults
+!launcher/sdkconfig.waveshare_s31_43
+!launcher/dependencies.lock
+!launcher/managed_components/
